@@ -20,3 +20,9 @@ Hi this is where I post my homework<br>
 [W7_4](https://github.com/Carson-11-7/Python_programming_W7_4)<br>
 [W7_5](https://github.com/Carson-11-7/Python_programming_W7_5)<br>
 ----
+[W7_4](https://github.com/Carson-11-7/Python_programming_W8_5)<br>
+[W7_5](https://github.com/Carson-11-7/Python_programming_W8_6)<br>
+----
+[W7_4](https://github.com/Carson-11-7/Python_programming_W9_5)<br>
+[W7_5](https://github.com/Carson-11-7/Python_programming_W9_6)<br>
+----
