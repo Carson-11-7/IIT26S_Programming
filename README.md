@@ -26,3 +26,6 @@ Hi this is where I post my homework<br>
 [W9_5](https://github.com/Carson-11-7/Python_programming_W9_5)<br>
 [W9_6](https://github.com/Carson-11-7/Python_programming_W9_6)<br>
 ----
+[W10_3](https://github.com/Carson-11-7/Python_programming_W10_3)<br>
+[W10_4](https://github.com/Carson-11-7/Python_programming_W10_4)<br>
+----
