@@ -1,4 +1,3 @@
-
 import sys
 
 def readValues(PFilename: str, values: list[int]) -> None:
